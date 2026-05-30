@@ -1,0 +1,5 @@
+mri_env/
+dataset/
+gen_images/
+gez_images_128_2/
+*.pt
